@@ -1,0 +1,28 @@
+body {
+  font-family: 'Times New Roman', Times, serif;
+  max-width: 600px;
+  margin: auto;
+  background: #7595d2;
+  padding: 20px;
+  line-height: 1.6;
+}
+
+h1 {
+  text-align: center;
+  nav-index: center;
+}
+
+p {
+  color: #050505;
+}
+
+hr {
+  margin: 20px 0;
+}
+.card {
+  background: white;
+  color: black;
+  margin: 20px;
+  padding: 20px;
+  border-radius: 10px;
+}
